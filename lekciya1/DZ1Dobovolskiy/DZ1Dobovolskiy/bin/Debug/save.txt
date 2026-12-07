@@ -1,0 +1,16 @@
+Марка        Владелец     Год выпуска  В гараже с   Цена        
+Toyota       Dmitriy      1995         2024         1620088     
+Lexus        Sergey       2001         2010         3840436     
+Toyota       Luka         2003         2024         1335601     
+Haval        Luba         2006         2016         9248412     
+Lada         Dmitriy      2008         2016         8331123     
+Toyota       Dmitriy      2008         2015         8214233     
+Lexus        Dmitriy      2009         2013         545714      
+UAZ          Kevin        2011         2024         3732474     
+Toyota       Dmitriy      2012         2021         7877238     
+Lexus        Luba         2017         2023         4077473     
+Lada         Luba         2018         2024         7905133     
+UAZ          Luka         2021         2024         3261701     
+Haval        Kevin        2023         2023         8544048     
+Lexus        Sergey       2025         2025         687713      
+Lexus        Sergey       2025         2025         5307762     

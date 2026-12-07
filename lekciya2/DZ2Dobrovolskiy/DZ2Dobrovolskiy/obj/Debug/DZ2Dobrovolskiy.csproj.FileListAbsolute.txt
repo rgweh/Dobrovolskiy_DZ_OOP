@@ -1,0 +1,9 @@
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\leckiya2\DZ2Dobrovolskiy\DZ2Dobrovolskiy\obj\Debug\DZ2Dobrovolskiy.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\leckiya2\DZ2Dobrovolskiy\DZ2Dobrovolskiy\bin\Debug\DZ2Dobrovolskiy.exe.config
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\leckiya2\DZ2Dobrovolskiy\DZ2Dobrovolskiy\bin\Debug\DZ2Dobrovolskiy.exe
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\leckiya2\DZ2Dobrovolskiy\DZ2Dobrovolskiy\bin\Debug\DZ2Dobrovolskiy.pdb
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\leckiya2\DZ2Dobrovolskiy\DZ2Dobrovolskiy\obj\Debug\DZ2Dobrovolskiy.Properties.Resources.resources
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\leckiya2\DZ2Dobrovolskiy\DZ2Dobrovolskiy\obj\Debug\DZ2Dobrovolskiy.csproj.GenerateResource.cache
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\leckiya2\DZ2Dobrovolskiy\DZ2Dobrovolskiy\obj\Debug\DZ2Dobrovolskiy.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\leckiya2\DZ2Dobrovolskiy\DZ2Dobrovolskiy\obj\Debug\DZ2Dobrovolskiy.exe
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\leckiya2\DZ2Dobrovolskiy\DZ2Dobrovolskiy\obj\Debug\DZ2Dobrovolskiy.pdb

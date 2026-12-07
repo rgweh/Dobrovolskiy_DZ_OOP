@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\lekciya4\\DZ5Dobrovolskit\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C08F517F-CD0A-47AE-A090-852F5AAFA903}|DZ5Dobrovolskit\\DZ5Dobrovolskit.csproj|c:\\users\\user\\onedrive\\desktop\\\u0443\u0447\u0435\u0431\u0430\\\u043E\u043E\u043F\\lekciya4\\dz5dobrovolskit\\dz5dobrovolskit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C08F517F-CD0A-47AE-A090-852F5AAFA903}|DZ5Dobrovolskit\\DZ5Dobrovolskit.csproj|solutionrelative:dz5dobrovolskit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\lekciya4\\DZ5Dobrovolskit\\DZ5Dobrovolskit\\Program.cs",
+              "RelativeDocumentMoniker": "DZ5Dobrovolskit\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\lekciya4\\DZ5Dobrovolskit\\DZ5Dobrovolskit\\Program.cs",
+              "RelativeToolTip": "DZ5Dobrovolskit\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwCUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T03:55:57.723Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

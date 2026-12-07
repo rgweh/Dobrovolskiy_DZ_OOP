@@ -1,0 +1,7 @@
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya1\DZ1Dobovolskiy\DZ1Dobovolskiy\obj\Debug\DZ1Dobovolskiy.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya1\DZ1Dobovolskiy\DZ1Dobovolskiy\obj\Debug\DZ1Dobovolskiy.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya1\DZ1Dobovolskiy\DZ1Dobovolskiy\bin\Debug\DZ1Dobovolskiy.exe.config
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya1\DZ1Dobovolskiy\DZ1Dobovolskiy\bin\Debug\DZ1Dobovolskiy.exe
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya1\DZ1Dobovolskiy\DZ1Dobovolskiy\bin\Debug\DZ1Dobovolskiy.pdb
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya1\DZ1Dobovolskiy\DZ1Dobovolskiy\obj\Debug\DZ1Dobovolskiy.exe
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya1\DZ1Dobovolskiy\DZ1Dobovolskiy\obj\Debug\DZ1Dobovolskiy.pdb

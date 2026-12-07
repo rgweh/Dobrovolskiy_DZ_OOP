@@ -1,0 +1,7 @@
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya4\DZ5Dobrovolskit\DZ5Dobrovolskit\bin\Debug\DZ5Dobrovolskit.exe.config
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya4\DZ5Dobrovolskit\DZ5Dobrovolskit\bin\Debug\DZ5Dobrovolskit.exe
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya4\DZ5Dobrovolskit\DZ5Dobrovolskit\bin\Debug\DZ5Dobrovolskit.pdb
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya4\DZ5Dobrovolskit\DZ5Dobrovolskit\obj\Debug\DZ5Dobrovolskit.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya4\DZ5Dobrovolskit\DZ5Dobrovolskit\obj\Debug\DZ5Dobrovolskit.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya4\DZ5Dobrovolskit\DZ5Dobrovolskit\obj\Debug\DZ5Dobrovolskit.exe
+C:\Users\user\OneDrive\Desktop\Учеба\ООП\lekciya4\DZ5Dobrovolskit\DZ5Dobrovolskit\obj\Debug\DZ5Dobrovolskit.pdb

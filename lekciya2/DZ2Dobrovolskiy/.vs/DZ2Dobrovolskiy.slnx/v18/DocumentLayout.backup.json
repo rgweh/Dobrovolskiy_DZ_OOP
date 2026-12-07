@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|c:\\users\\user\\onedrive\\desktop\\\u0443\u0447\u0435\u0431\u0430\\\u043E\u043E\u043F\\leckiya2\\dz2dobrovolskiy\\dz2dobrovolskiy\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|solutionrelative:dz2dobrovolskiy\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\dz2dobrovolskiy\\coffeesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|solutionrelative:dz2dobrovolskiy\\coffeesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\dz2dobrovolskiy\\coffeetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|solutionrelative:dz2dobrovolskiy\\coffeetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\dz2dobrovolskiy\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|solutionrelative:dz2dobrovolskiy\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\dz2dobrovolskiy\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|solutionrelative:dz2dobrovolskiy\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\dz2dobrovolskiy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|solutionrelative:dz2dobrovolskiy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\dz2dobrovolskiy\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{083255DB-C790-4C28-87BB-483D756FBF2F}|DZ2Dobrovolskiy\\DZ2Dobrovolskiy.csproj|solutionrelative:dz2dobrovolskiy\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CoffeeType.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\CoffeeType.cs",
+              "RelativeDocumentMoniker": "DZ2Dobrovolskiy\\CoffeeType.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\CoffeeType.cs",
+              "RelativeToolTip": "DZ2Dobrovolskiy\\CoffeeType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:11:08.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\App.config",
+              "RelativeDocumentMoniker": "DZ2Dobrovolskiy\\App.config",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\App.config",
+              "RelativeToolTip": "DZ2Dobrovolskiy\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-12-05T08:37:17.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "DZ2Dobrovolskiy\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "DZ2Dobrovolskiy\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T08:36:57.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CoffeeSize.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\CoffeeSize.cs",
+              "RelativeDocumentMoniker": "DZ2Dobrovolskiy\\CoffeeSize.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\CoffeeSize.cs",
+              "RelativeToolTip": "DZ2Dobrovolskiy\\CoffeeSize.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:11:08.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\Form1.cs",
+              "RelativeDocumentMoniker": "DZ2Dobrovolskiy\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\Form1.cs",
+              "RelativeToolTip": "DZ2Dobrovolskiy\\Form1.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAqwJQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T08:13:19.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\Program.cs",
+              "RelativeDocumentMoniker": "DZ2Dobrovolskiy\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\Program.cs",
+              "RelativeToolTip": "DZ2Dobrovolskiy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T08:11:55.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\Form1.cs",
+              "RelativeDocumentMoniker": "DZ2Dobrovolskiy\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u041E\u041E\u041F\\leckiya2\\DZ2Dobrovolskiy\\DZ2Dobrovolskiy\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "DZ2Dobrovolskiy\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T08:10:35.076Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
